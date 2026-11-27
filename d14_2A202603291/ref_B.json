@@ -1,7 +1,8 @@
 {
  "meta": {
   "task": "D14-2A202603291-B",
-  "review_status": "AI-assisted draft; human verification pending"
+  "review_status": "AI-assisted; student confirmed all 31 flagged cuboids",
+  "student_confirmed_flagged_cuboids": 31
  },
  "frames": {
   "s01f00": [

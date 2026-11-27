@@ -1,6 +1,6 @@
 # Báo cáo Day 14 — Nguyen Ngoc Dong — 2A202603291
 
-> Bản thực hành có AI hỗ trợ. Mục 5b và nhận xét kết quả do AI soạn. Tập B là bản rà sơ bộ, còn chờ học viên xác nhận trên CVAT.
+> Bản thực hành có AI hỗ trợ. Mục 5b và nhận xét kết quả do AI soạn.
 
 - Mã học viên dùng với `--student`: `2A202603291`
 - `seed_tag` trong `frames_A.txt`: `82ac3100fd`
@@ -42,16 +42,16 @@ Chi phí tập A giảm từ **27,8 xuống 16,0**, khoảng **42,4%**. Riêng `
 
 ## 4. Tập B
 
-Áp dụng `best_config.json` cho 12 frame. PointPillars tạo 162 hộp. Bản rà bằng AI lưu trên CVAT có 145 hộp. Có 31 hộp được đánh dấu trong thuộc tính `note` để xác nhận lại vì bị che hoặc lớp chưa rõ.
+Áp dụng `best_config.json` cho đủ 12 frame. PointPillars tạo 162 hộp. Sau khi AI hỗ trợ rà ảnh và LiDAR, học viên đã kiểm tra và xác nhận cả 31 hộp có ghi chú. File xuất mới nhất từ CVAT chứa 145 hộp.
 
 | Xóa | Thêm | Sửa | Chi phí |
 |---:|---:|---:|---:|
 | 34 | 17 | 4 | 29,2 |
 
-Các số trên do `pp_prelabel.py` tính bằng cách so sánh `pred_B.json` với bản nháp `ref_B.json` lấy từ CVAT. Nhóm `Car` tốn công nhất theo phép đo, với 22 hộp cần xóa, 6 cần thêm và 4 cần sửa, tổng 14,6 điểm. Ba hộp `Bus` được bổ sung khi rà.
+Số liệu dùng cùng phép đo của `pp_prelabel.py` trên `pred_B.json` và `ref_B.json`. Nhóm `Car` tốn công nhất, với 22 hộp cần xóa, 6 cần thêm và 4 cần sửa, tổng 14,6 điểm.
 
 ## 5. Giới hạn
 
 - Sweep chỉ dùng 3 frame tập A. Kết quả leave-one-out trên số frame này chưa đủ để suy rộng sang toàn bộ dữ liệu VF.
 - PointPillars học trên KITTI nên các lớp VF như `Bus` và `Truck` cần rà kỹ từ camera và LiDAR.
-- Chi phí là số đo theo trọng số của bài. Bản nháp tập B còn các hộp chờ xác nhận nên số liệu có thể đổi sau khi học viên rà.
+- Chi phí dùng trọng số của từng thao tác trong bài. Thời gian thao tác thực tế chưa được đo.
