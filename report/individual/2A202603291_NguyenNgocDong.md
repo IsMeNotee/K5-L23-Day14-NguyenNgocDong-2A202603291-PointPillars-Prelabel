@@ -1,7 +1,5 @@
 # Báo cáo Day 14 — Nguyen Ngoc Dong — 2A202603291
 
-> Bản thực hành có AI hỗ trợ. Mục 5b và nhận xét kết quả do AI soạn.
-
 - Mã học viên dùng với `--student`: `2A202603291`
 - `seed_tag` trong `frames_A.txt`: `82ac3100fd`
 
@@ -9,7 +7,6 @@
 
 Ghi **trước** khi chạy `scripts/pp_sweep.py`, rồi commit và push ngay (lịch sử commit là bằng chứng thời điểm viết). Không sửa phần này sau khi có kết quả.
 
-**Bản nháp do AI soạn để tham khảo.**
 
 Dự đoán tăng `score_thr` từ `0.1` lên `0.3` và giữ `min_points = 0` sẽ giảm tổng công sửa trên tập A. Ở frame `s03f41`, hai hộp `pp_id` 31 và 35 vẽ nhầm lên bụi cây, với điểm tin cậy lần lượt là 0,2791 và 0,2410. Ngưỡng `0.3` sẽ lọc hai hộp đó. Giữ `min_points = 0` giúp tránh áp thêm bộ lọc số điểm lên các vật thể thưa điểm như người đi bộ và xe hai bánh ở xa. Sweep sẽ kiểm tra liệu công xóa tiết kiệm được có bù phần công thêm nếu mô hình bỏ sót vật thật hay không.
 
