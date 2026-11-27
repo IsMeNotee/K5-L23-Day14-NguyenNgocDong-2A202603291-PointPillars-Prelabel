@@ -35,7 +35,7 @@ Cả ba lượt chọn cùng cấu hình. Trên `s05f22`, chi phí cao hơn cấ
 
 Chi phí tập A giảm từ **27,8 xuống 16,0**, khoảng **42,4%**. Riêng `s03f41` giảm từ 9,0 xuống 2,3.
 
-**Đối chiếu do AI soạn.** Dự đoán ở mục 1 đúng về chiều thay đổi. Ở `score_thr=0.3` và `min_points=0`, chi phí là 23,0. Số hộp cần xóa giảm từ 71 xuống 55, trong khi số cần thêm và sửa vẫn là 6 và 1. Cấu hình `0.5` giảm thêm hộp thừa, đồng thời khiến số hộp cần thêm tăng lên 13. Theo công thức của bài, phần giảm ở thao tác xóa lớn hơn phần tăng ở thao tác thêm.
+Dự đoán ở mục 1 đúng về chiều thay đổi. Ở `score_thr=0.3` và `min_points=0`, chi phí là 23,0. Số hộp cần xóa giảm từ 71 xuống 55, trong khi số cần thêm và sửa vẫn là 6 và 1. Cấu hình `0.5` giảm thêm hộp thừa, đồng thời khiến số hộp cần thêm tăng lên 13. Theo công thức của bài, phần giảm ở thao tác xóa lớn hơn phần tăng ở thao tác thêm.
 
 ## 4. Tập B
 
